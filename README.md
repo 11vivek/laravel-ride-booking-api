@@ -41,40 +41,38 @@ A ride is marked as completed only when:
 
 ## Installation Steps
 
-git clone <your-repo-url>
-cd ride-booking
-composer install
-cp .env.example .env
-php artisan key:generate
+- git clone <your-repo-url>
+- cd ride-booking
+- composer install
+- cp .env.example .env
+- php artisan key:generate
 
 
 ## Database Setup
 
-Create database ride_booking
-Update .env file with DB credentials
-php artisan migrate
-php artisan serve
+- Create database ride_booking
+- Update .env file with DB credentials
+- php artisan migrate
+- php artisan serve
 
 ## API Endpoints
 
 ## For Passenger
-
-POST /api/passenger/create-ride
-POST /api/passenger/approve-driver
-POST /api/passenger/complete-ride
+- POST /api/passenger/create-ride
+- POST /api/passenger/approve-driver
+- POST /api/passenger/complete-ride
 
 ## For Driver
-
-POST /api/driver/update-location
-GET /api/driver/nearby-rides
-POST /api/driver/request-ride
-POST /api/driver/complete-ride
+- POST /api/driver/update-location
+- GET /api/driver/nearby-rides
+- POST /api/driver/request-ride
+- POST /api/driver/complete-ride
 
 ## Admin Panel
-http://127.0.0.1:8000/admin/rides
+- http://127.0.0.1:8000/admin/rides
+
 
 ## Notes
-
-Authentication is not implemented as per assessment requirement
-Role-based logic is handled internally
-APIs return JSON responses
+- Authentication is not implemented as per assessment requirement
+- Role-based logic is handled internally
+- APIs return JSON responses
