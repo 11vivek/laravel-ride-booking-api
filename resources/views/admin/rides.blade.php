@@ -6,6 +6,8 @@
   <th>Status</th>
   <th>Passenger</th>
   <th>Driver</th>
+  <th colspan="2">Passenger coordinates</th>
+  <th colspan="2">Driver coordinates</th>
 </tr>
 
 @foreach($rides as $ride)
@@ -14,6 +16,10 @@
   <td>{{ $ride->status }}</td>
   <td>{{ $ride->passenger_id }}</td>
   <td>{{ $ride->driver_id }}</td>
+  <td>{{ $ride->pickup_lat }}</td>
+  <td>{{ $ride->pickup_lng }}</td>
+  <td>{{ $ride->dest_lat }}</td>
+  <td>{{ $ride->dest_lng }}</td>
 </tr>
 @endforeach
 </table>
