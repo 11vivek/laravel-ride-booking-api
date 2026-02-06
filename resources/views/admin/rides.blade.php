@@ -18,8 +18,10 @@
   <td>{{ $ride->driver_id }}</td>
   <td>{{ $ride->pickup_lat }}</td>
   <td>{{ $ride->pickup_lng }}</td>
+  <!-- <td>{{ $ride->pickup_address }}</td>  -->
   <td>{{ $ride->dest_lat }}</td>
   <td>{{ $ride->dest_lng }}</td>
+  <!-- <td>{{ $ride->dest_address }}</td>  -->
 </tr>
 @endforeach
 </table>

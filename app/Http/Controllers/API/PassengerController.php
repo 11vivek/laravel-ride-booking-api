@@ -3,6 +3,8 @@
 namespace App\Http\Controllers\API;
 use App\Models\Ride;
 use Illuminate\Http\Request;
+use App\Models\User;
+use App\Models\Driver;
 
 use App\Http\Controllers\Controller;
 

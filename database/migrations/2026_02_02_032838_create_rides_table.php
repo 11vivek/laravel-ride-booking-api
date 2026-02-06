@@ -25,15 +25,36 @@ class CreateRidesTable extends Migration
             $table->decimal('pickup_lng', 10, 7);
             $table->decimal('dest_lat', 10, 7);
             $table->decimal('dest_lng', 10, 7);
+            $table->string('pickup_address')->nullable();
+            $table->string('dest_address')->nullable();
+            $table->decimal('distance_km', 8, 2)->nullable();
+            $table->decimal('fare_amount', 8, 2)->nullable();
             $table->enum('status', [
                 'pending',
-                'driver_requested',
                 'approved',
-                'completed'
+                'assigned',
+                'confirmed',
+                'completed',
+                'cancelled'
             ])->default('pending');
             $table->boolean('passenger_completed')->default(false);
             $table->boolean('driver_completed')->default(false);
             $table->timestamps();
+            $table->enum('ride_status', [
+            'created',
+            'assigned',
+            'confirmed',
+            'ongoing',
+            'completed',
+            'cancelled'
+        ])->default('created');
+
+        $table->enum('payment_status', [
+            'unpaid',
+            'paid',
+            'failed',
+            'refunded'
+        ])->default('unpaid');
         });
     }
 
